@@ -1,0 +1,110 @@
+{
+ "manifestVersion": "v19-fragment",
+ "note": "Separate fragment: models.manifest.json was NOT modified in v19 (additive-only, no existing file touched). Append these entries to models.manifest.json models[] when wiring (same as v17).",
+ "labels": {
+  "bronze": "Bronze",
+  "iron": "Iron",
+  "royal": "Royal"
+ },
+ "models": [
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_bronze_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod0.glb",
+   "tier": "Bronze",
+   "lod": 0,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_bronze_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod1.glb",
+   "tier": "Bronze",
+   "lod": 1,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_bronze_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod2.glb",
+   "tier": "Bronze",
+   "lod": 2,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_iron_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod0.glb",
+   "tier": "Iron",
+   "lod": 0,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_iron_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod1.glb",
+   "tier": "Iron",
+   "lod": 1,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_iron_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod2.glb",
+   "tier": "Iron",
+   "lod": 2,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_royal_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod0.glb",
+   "tier": "Royal",
+   "lod": 0,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_royal_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod1.glb",
+   "tier": "Royal",
+   "lod": 1,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  },
+  {
+   "file": "models/units/captain/ae_raid_captain_rigged_royal_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tierOf": "models/units/captain/ae_raid_captain_rigged_lod2.glb",
+   "tier": "Royal",
+   "lod": 2,
+   "issue": "#404",
+   "kind": "captain",
+   "usedBy": "squad captains only; never kings; duel commanders stay on KingModel"
+  }
+ ]
+}

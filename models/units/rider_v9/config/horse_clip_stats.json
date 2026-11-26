@@ -1,0 +1,119 @@
+{
+ "note": "Per-clip stats from the horse_stylized_dip.glb clips on the rebuilt horse skeleton (native file units, rest ground = viewer groundNative).",
+ "clips": {
+  "HorseALL_Idle": {
+   "frames": 100,
+   "seatYMin": 0.8123,
+   "seatYMax": 0.8528,
+   "minY": -0.6077
+  },
+  "HorseALL_Idle3": {
+   "frames": 100,
+   "seatYMin": 0.8304,
+   "seatYMax": 0.8382,
+   "minY": -0.5796
+  },
+  "HorseALL_SlowIdle": {
+   "frames": 100,
+   "seatYMin": 0.8638,
+   "seatYMax": 0.8789,
+   "minY": -0.5749
+  },
+  "HorseALL_SlowWalk": {
+   "frames": 100,
+   "seatYMin": 1.4236,
+   "seatYMax": 1.4431,
+   "minY": -0.059
+  },
+  "HorseALL_RunLoop": {
+   "frames": 100,
+   "seatYMin": 1.4063,
+   "seatYMax": 1.4427,
+   "minY": -0.0887
+  },
+  "HorseALL_Attack": {
+   "frames": 100,
+   "seatYMin": 0.784,
+   "seatYMax": 0.9133,
+   "minY": -0.6442
+  },
+  "HorseALL_KnockedBack": {
+   "frames": 100,
+   "seatYMin": 0.4083,
+   "seatYMax": 1.0849,
+   "minY": -0.688
+  },
+  "HorseALL_Dying": {
+   "frames": 100,
+   "seatYMin": 0.4503,
+   "seatYMax": 1.0806,
+   "minY": -0.569
+  },
+  "HorseALL_Restless": {
+   "frames": 60,
+   "seatYMin": 0.8599,
+   "seatYMax": 0.9184,
+   "minY": -0.57
+  },
+  "HorseALL_Restless2": {
+   "frames": 60,
+   "seatYMin": 0.8243,
+   "seatYMax": 1.0439,
+   "minY": -0.613
+  },
+  "HorseALL_Restless3": {
+   "frames": 60,
+   "seatYMin": 0.8145,
+   "seatYMax": 0.8304,
+   "minY": -0.5984
+  },
+  "HorseALL_Rearing": {
+   "frames": 60,
+   "seatYMin": 0.8275,
+   "seatYMax": 1.12,
+   "minY": -0.5785
+  },
+  "HorseALL_Rearing2": {
+   "frames": 60,
+   "seatYMin": 0.8158,
+   "seatYMax": 1.1413,
+   "minY": -0.5853
+  },
+  "HorseALL_Bucking": {
+   "frames": 60,
+   "seatYMin": 0.474,
+   "seatYMax": 1.0865,
+   "minY": -1.099
+  },
+  "HorseALL_HoofScrape": {
+   "frames": 60,
+   "seatYMin": 0.8115,
+   "seatYMax": 0.8466,
+   "minY": -0.6235
+  },
+  "HorseALL_HoofScrape2": {
+   "frames": 60,
+   "seatYMin": 0.8483,
+   "seatYMax": 0.8904,
+   "minY": -0.591
+  },
+  "HorseALL_BackUp": {
+   "frames": 60,
+   "seatYMin": 1.3795,
+   "seatYMax": 1.3971,
+   "minY": -0.0536
+  },
+  "HorseALL_LoneRanger": {
+   "frames": 60,
+   "seatYMin": 1.2504,
+   "seatYMax": 1.6563,
+   "minY": -0.0847
+  },
+  "HorseALL_IdleEars": {
+   "frames": 60,
+   "seatYMin": 1.2514,
+   "seatYMax": 1.3861,
+   "minY": -0.0958
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "note": "Mounted clip mapping (horse clip -> rider clip). Replaces Idle_Seated/Combat_Stance/Charge/Hit_Reaction/Dead in the rider row of battleClips.ts and slimRiderCharging().",
+ "horseClipsFile": "models/units/clips/horse_stylized_dip.glb",
+ "map": {
+  "HorseALL_Idle": "Riding_Idle",
+  "HorseALL_Idle3": "Riding_Idle",
+  "HorseALL_SlowIdle": "Riding_Idle",
+  "HorseALL_SlowWalk": "Riding_Idle",
+  "HorseALL_RunLoop": "Riding_Gallop",
+  "HorseALL_Attack": "Riding_Attack",
+  "HorseALL_Dying": "Riding_Fall"
+ },
+ "mountedHit": {
+  "horse": "HorseALL_Restless",
+  "horsePlay": [
+   0,
+   1.6
+  ],
+  "rider": "Riding_Hit",
+  "riderDur": 0.98333,
+  "thenRider": "Riding_Idle at t%2"
+ },
+ "riderlessHorse": {
+  "hit": "HorseALL_KnockedBack"
+ },
+ "attack": {
+  "riderDur": 4.78333,
+  "hitAt": 1.9,
+  "cutAt": 1.9
+ },
+ "fall": {
+  "riderClip": "Riding_Fall",
+  "riderDur": 5.55,
+  "detachFile": "models/units/rider_v9/config/fall_detach_v5.json"
+ },
+ "seatOffsetNative": [
+  0,
+  0.1825,
+  0.0589
+ ],
+ "seatOffsetReviewMetres": [
+  0,
+  0.279,
+  0.09
+ ],
+ "reviewScale": {
+  "horse": 1.5287,
+  "knightWorld": 1.365
+ }
+}

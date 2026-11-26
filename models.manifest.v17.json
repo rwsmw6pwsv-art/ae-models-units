@@ -1,0 +1,221 @@
+{
+ "manifestVersion": "v17-fragment",
+ "note": "Separate fragment: models.manifest.json was NOT modified in v17 (additive-only, no existing file touched). Append these entries to models.manifest.json models[] when wiring (same as v16).",
+ "labels": {
+  "bronze": "Bronze",
+  "silver": "Iron",
+  "gold": "Royal"
+ },
+ "models": [
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_bronze_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Bronze",
+   "lod": 0,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_bronze_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Bronze",
+   "lod": 1,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_bronze_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Bronze",
+   "lod": 2,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_silver_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Iron",
+   "lod": 0,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_silver_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Iron",
+   "lod": 1,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_silver_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Iron",
+   "lod": 2,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_gold_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Royal",
+   "lod": 0,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_gold_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Royal",
+   "lod": 1,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/horse_meshy3/ae_horse_meshy3_rebuild_gold_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "kind": "mount",
+   "tier": "Royal",
+   "lod": 2,
+   "issue": "#401",
+   "seatFrom": "models/units/horse_stylized.glb (Seat node; same 82-joint skeleton)",
+   "clipsFile": "models/units/clips/horse_stylized_dip.glb"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_bronze_riding_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Bronze",
+   "lod": 0,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_bronze_riding_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Bronze",
+   "lod": 1,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_bronze_riding_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Bronze",
+   "lod": 2,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/knight_sword_bronze.glb",
+   "tier": "Bronze",
+   "issue": "#401",
+   "kind": "prop",
+   "socket": "models/units/rider_v9/config/sword_socket.json",
+   "note": "origin = grip centre, blade +Y, knight-file units; nodes Sword + Fist"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_silver_riding_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Iron",
+   "lod": 0,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_silver_riding_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Iron",
+   "lod": 1,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_silver_riding_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Iron",
+   "lod": 2,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/knight_sword_silver.glb",
+   "tier": "Iron",
+   "issue": "#401",
+   "kind": "prop",
+   "socket": "models/units/rider_v9/config/sword_socket.json",
+   "note": "origin = grip centre, blade +Y, knight-file units; nodes Sword + Fist"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_gold_riding_lod0.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Royal",
+   "lod": 0,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_gold_riding_lod1.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Royal",
+   "lod": 1,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/ae_rider_rigged_gold_riding_lod2.glb",
+   "forward": "+Z",
+   "up": "+Y",
+   "tier": "Royal",
+   "lod": 2,
+   "issue": "#401",
+   "clips": "Riding_Idle,Riding_Gallop,Riding_Attack,Riding_Hit,Riding_Fall + 7 base clips (12)"
+  },
+  {
+   "file": "models/units/rider_v9/knight_sword_gold.glb",
+   "tier": "Royal",
+   "issue": "#401",
+   "kind": "prop",
+   "socket": "models/units/rider_v9/config/sword_socket.json",
+   "note": "origin = grip centre, blade +Y, knight-file units; nodes Sword + Fist"
+  },
+  {
+   "file": "models/units/clips/horse_stylized_dip.glb",
+   "kind": "clips",
+   "issue": "#401",
+   "note": "horse_stylized.glb with damped RunLoop/SlowWalk; 30 clips, 82 joints"
+  }
+ ]
+}

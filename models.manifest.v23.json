@@ -1,0 +1,86 @@
+{
+  "manifestVersion": 1,
+  "package": "ae-models-units",
+  "version": "v23",
+  "additiveOn": "v22",
+  "models": [
+    {
+      "file": "models/units/armour/archer_bronze.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/archer_bronze_1024_albedo.webp",
+        "models/units/armour/textures/archer_bronze_1024_mr.webp",
+        "models/units/armour/textures/archer_bronze_1024_normal.webp",
+        "models/units/armour/textures/archer_bronze_512_albedo.webp",
+        "models/units/armour/textures/archer_bronze_512_mr.webp",
+        "models/units/armour/textures/archer_bronze_512_normal.webp"
+      ]
+    },
+    {
+      "file": "models/units/armour/archer_iron.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/archer_iron_1024_albedo.webp",
+        "models/units/armour/textures/archer_iron_1024_mr.webp",
+        "models/units/armour/textures/archer_iron_1024_normal.webp",
+        "models/units/armour/textures/archer_iron_512_albedo.webp",
+        "models/units/armour/textures/archer_iron_512_mr.webp",
+        "models/units/armour/textures/archer_iron_512_normal.webp"
+      ]
+    },
+    {
+      "file": "models/units/armour/archer_royal.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/archer_royal_1024_albedo.webp",
+        "models/units/armour/textures/archer_royal_1024_mr.webp",
+        "models/units/armour/textures/archer_royal_1024_normal.webp",
+        "models/units/armour/textures/archer_royal_512_albedo.webp",
+        "models/units/armour/textures/archer_royal_512_mr.webp",
+        "models/units/armour/textures/archer_royal_512_normal.webp"
+      ]
+    },
+    {
+      "file": "models/units/armour/warrior_bronze.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/warrior_bronze_1024_albedo.webp",
+        "models/units/armour/textures/warrior_bronze_1024_mr.webp",
+        "models/units/armour/textures/warrior_bronze_1024_normal.webp",
+        "models/units/armour/textures/warrior_bronze_512_albedo.webp",
+        "models/units/armour/textures/warrior_bronze_512_mr.webp",
+        "models/units/armour/textures/warrior_bronze_512_normal.webp"
+      ]
+    },
+    {
+      "file": "models/units/armour/warrior_iron.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/warrior_iron_1024_albedo.webp",
+        "models/units/armour/textures/warrior_iron_1024_mr.webp",
+        "models/units/armour/textures/warrior_iron_1024_normal.webp",
+        "models/units/armour/textures/warrior_iron_512_albedo.webp",
+        "models/units/armour/textures/warrior_iron_512_mr.webp",
+        "models/units/armour/textures/warrior_iron_512_normal.webp"
+      ]
+    },
+    {
+      "file": "models/units/armour/warrior_royal.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "textures": [
+        "models/units/armour/textures/warrior_royal_1024_albedo.webp",
+        "models/units/armour/textures/warrior_royal_1024_mr.webp",
+        "models/units/armour/textures/warrior_royal_1024_normal.webp",
+        "models/units/armour/textures/warrior_royal_512_albedo.webp",
+        "models/units/armour/textures/warrior_royal_512_mr.webp",
+        "models/units/armour/textures/warrior_royal_512_normal.webp"
+      ]
+    }
+  ]
+}
